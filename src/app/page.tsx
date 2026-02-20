@@ -34,16 +34,23 @@ export default function Home() {
                 </Button>
               </div>
             </div>
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <Image 
-                src={heroImage?.imageUrl || ''} 
-                alt={heroImage?.description || ''}
-                width={1200}
-                height={600}
-                className="object-cover"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent" />
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-muted min-h-[400px] flex items-center justify-center">
+              {heroImage?.imageUrl ? (
+                <>
+                  <Image 
+                    src={heroImage.imageUrl} 
+                    alt={heroImage.description}
+                    width={1200}
+                    height={600}
+                    className="object-cover"
+                    priority
+                    data-ai-hint={heroImage.imageHint}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent" />
+                </>
+              ) : (
+                <div className="text-muted-foreground font-medium">Loading preview...</div>
+              )}
             </div>
           </div>
         </section>
