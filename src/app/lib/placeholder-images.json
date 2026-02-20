@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-interview",
+      "description": "Professional engineering interview setting",
+      "imageUrl": "https://picsum.photos/seed/interview-1/1200/600",
+      "imageHint": "engineering interview"
+    },
+    {
+      "id": "software-eng",
+      "description": "Software Engineering visualization",
+      "imageUrl": "https://picsum.photos/seed/software/400/300",
+      "imageHint": "software engineering"
+    },
+    {
+      "id": "electrical-eng",
+      "description": "Electrical Engineering workspace",
+      "imageUrl": "https://picsum.photos/seed/electrical/400/300",
+      "imageHint": "electrical engineering"
+    },
+    {
+      "id": "mechanical-eng",
+      "description": "Mechanical Engineering design",
+      "imageUrl": "https://picsum.photos/seed/mechanical/400/300",
+      "imageHint": "mechanical engineering"
+    }
+  ]
+}
